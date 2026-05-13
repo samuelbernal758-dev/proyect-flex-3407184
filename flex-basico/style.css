@@ -1,0 +1,29 @@
+/* RESETEO DE ESTILOS NATIVOS*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*ESTILOS DEL BODY*/
+body {
+    font-family: Arial;
+    background-color: lightblue;
+}
+.flex_Container {
+    justify-content: flex-start;
+    flex-wrap: nowrap   ;
+    width: 600px;
+    height: 400px;
+    flex-direction: row;
+    background-color: white;
+    border: black solid 3px;
+    display: flex;
+}   
+
+.flex-item {
+    width: 100px;
+    height: 100px;
+    background-color: lightcoral;
+    border: black dashed 2px;
+}
